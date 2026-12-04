@@ -1,0 +1,6 @@
+{
+  "name": "자기소개",
+  "description": "송주호의 컴퓨터공학과 자기소개 안드로이드 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

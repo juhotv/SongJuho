@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">자기소개</string>
+    <string name="profile_badge_label">MY PROFILE</string>
+    <string name="student_name">송주호</string>
+    <string name="student_department">컴퓨터공학과</string>
+    <string name="department_label">전공 학과</string>
+    <string name="interests_label">관심 분야</string>
+    <string name="interest_ai">인공지능</string>
+    <string name="interest_app_dev">앱 개발</string>
+    <string name="greet_button_text">인사하기</string>
+    <string name="greeting_message">반갑습니다!</string>
+    <string name="greeting_submessage">%1$s에 관심이 많은 %2$s %3$s입니다.</string>
+    <string name="dream_button_text">나의 꿈</string>
+    <string name="dream_message">저는 훌륭한 AI 개발자가 되고 싶습니다!</string>
+    <string name="hobby_button_text">나의 취미</string>
+    <string name="hobby_message">제 취미는 음악 감상과 새로운 앱 아이디어를 코딩해보는 것입니다!</string>
+    <string name="avatar_content_description">송주호와 고양이 프로필 아바타</string>
+
+    <string name="saved_profiles_title">저장된 자기소개 목록</string>
+    <string name="add_profile_button">새 정보 저장</string>
+    <string name="edit_profile_title">자기소개 수정</string>
+    <string name="create_profile_title">새 자기소개 저장</string>
+    <string name="edit_button_description">수정</string>
+    <string name="delete_button_description">삭제</string>
+    <string name="field_name_label">이름</string>
+    <string name="field_department_label">학과</string>
+    <string name="field_interests_label">관심 분야 (쉼표로 구분)</string>
+    <string name="field_dream_label">나의 꿈</string>
+    <string name="save_button_text">저장하기</string>
+    <string name="update_button_text">수정하기</string>
+    <string name="cancel_button_text">취소</string>
+    <string name="empty_profiles_title">저장된 자기소개 정보가 없습니다</string>
+    <string name="empty_profiles_subtitle">아래 버튼을 눌러 이름, 학과, 관심 분야, 나의 꿈을 저장해 보세요.</string>
+    <string name="validation_empty_fields">모든 항목을 입력해 주세요.</string>
+    <string name="selected_badge">선택됨</string>
+</resources>
